@@ -1,7 +1,7 @@
 {
-    "version":  "1.7.3",
-    "build":  162,
-    "url":  "https://github.com/hoangkienpr/HK-Music-release/releases/download/v1.7.3/HK-Music-v1.7.3.apk",
-    "notes":  "update Banner",
+    "version":  "1.7.4",
+    "build":  163,
+    "url":  "https://github.com/hoangkienpr/HK-Music-release/releases/download/v1.7.4/HK-Music-v1.7.4.apk",
+    "notes":  "Update quảng bá mDNS remote",
     "size":  13551289
 }
