@@ -1,7 +1,7 @@
 {
-    "version":  "1.7.5",
-    "build":  164,
-    "url":  "https://github.com/hoangkienpr/HK-Music-release/releases/download/v1.7.5/HK-Music-v1.7.5.apk",
-    "notes":  "update option intro, fix crash music button",
-    "size":  13554257
+    "version":  "1.7.6",
+    "build":  165,
+    "url":  "https://github.com/hoangkienpr/HK-Music-release/releases/download/v1.7.6/HK-Music-v1.7.6.apk",
+    "notes":  "Update chức năng xuất nhạc thành video , và 1 số visualizer",
+    "size":  13614537
 }
